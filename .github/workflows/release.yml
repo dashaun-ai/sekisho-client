@@ -1,0 +1,14 @@
+name: release
+on:
+  push:
+    tags: ['v3.*']
+permissions: {contents: read, packages: write}
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with: {distribution: temurin, java-version: '25', cache: maven, server-id: github}
+      - run: ./mvnw verify deploy
+        env: {GITHUB_TOKEN: '${{ secrets.GITHUB_TOKEN }}'}

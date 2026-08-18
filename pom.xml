@@ -31,6 +31,8 @@
         <java.version>25</java.version>
         <spring-ai.version>2.0.0</spring-ai.version>
     </properties>
+    <distributionManagement><repository><id>github</id><name>GitHub Packages</name>
+        <url>https://maven.pkg.github.com/dashaun-ai/sekisho-client</url></repository></distributionManagement>
 
     <dependencyManagement>
         <dependencies>
