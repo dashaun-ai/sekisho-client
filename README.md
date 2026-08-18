@@ -17,7 +17,7 @@ There is no code to write. It is one auto-configuration, and the seam it hooks i
 <dependency>
     <groupId>ai.dashaun</groupId>
     <artifactId>sekisho-client</artifactId>
-    <version>0.1.0-SNAPSHOT</version>
+    <version>3.0.0-SNAPSHOT</version>
 </dependency>
 ```
 
@@ -68,6 +68,10 @@ sdk env
 
 Not on Maven Central yet, so consumers build it locally first. See
 [tegata](https://github.com/dashaun-ai/tegata) for a working consumer.
+
+Immutable `v3.x.y` tags are the canonical releases consumed by Kansei Version 3. Rollback restores
+the prior version in the platform compatibility manifest; published library versions are never
+overwritten.
 
 ## Configuration
 

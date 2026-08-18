@@ -12,7 +12,7 @@
 
     <groupId>ai.dashaun</groupId>
     <artifactId>sekisho-client</artifactId>
-    <version>0.1.0-SNAPSHOT</version>
+    <version>3.0.0-SNAPSHOT</version>
     <name>sekisho-client</name>
     <description>
         How any Spring AI application authenticates to a Sekisho model gateway: one client-credentials
